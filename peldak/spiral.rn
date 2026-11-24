@@ -1,0 +1,15 @@
+# Négyzetes spirál kifelé, változóval (a sorok között 1 mező rés marad)
+pálya 13 13
+start 6 6
+cél 0 0
+
+legyen n = 2
+ismételd 3 {
+  jobbra n
+  le n
+  n = n + 2
+  balra n
+  fel n
+  n = n + 2
+}
+kiír n

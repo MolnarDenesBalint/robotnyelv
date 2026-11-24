@@ -1,0 +1,15 @@
+# Labirintus: a robot a fal alatt kerüli ki az akadályt
+pálya 8 5
+start 0 2
+cél 7 2
+fal 3 0 3 3            # függőleges fal, alul van egy rés
+
+amíg poz_x < 7 {
+  ha szabad jobbra {
+    jobbra
+  } különben {
+    amíg nem szabad jobbra { le }   # lemegy a résig
+    jobbra 2                        # átmegy a falon
+    amíg poz_y > 2 { fel }          # visszamegy a cél sorába
+  }
+}

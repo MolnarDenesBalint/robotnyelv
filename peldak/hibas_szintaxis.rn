@@ -1,0 +1,4 @@
+pálya 5 5
+ha poz_x = 0 {
+  jobbra
+}
